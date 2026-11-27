@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "ALACA",
+    "slug": "alaca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "alaca",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "package": "com.serkanbahtiyar.alaca",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4EFE7",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4EFE7",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 250
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e10a52ac-1f14-4e95-b26b-71a74ddd307c"
+      }
+    }
+  }
+}
